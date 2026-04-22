@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"D:/Personal Assistant/pa_app\" && npx create-expo-app@latest . --template blank-typescript 2>&1)",
+      "Bash(cd \"D:/Personal Assistant\" && npx create-expo-app@latest pa_app_temp --template blank-typescript 2>&1)",
+      "Bash(ls:*)",
+      "Bash(cd \"D:/Personal Assistant/pa_app\" && npx expo install expo-router react-native-safe-area-context react-native-screens expo-linking expo-constants expo-system-ui 2>&1)",
+      "Bash(cd \"D:/Personal Assistant/pa_app\" && npx expo install nativewind tailwindcss@3.3.2 2>&1)",
+      "Bash(cd \"D:/Personal Assistant/pa_app\" && npm install nativewind tailwindcss@3.3.2 --legacy-peer-deps 2>&1)",
+      "Bash(head:*)",
+      "Bash(cd \"D:/Personal Assistant/pa_app\" && npx tsc --noEmit 2>&1)",
+      "Bash(cd \"D:/Personal Assistant/pa_app\" && npm install @expo/vector-icons --legacy-peer-deps 2>&1)",
+      "Bash(cd \"D:/Personal Assistant/pa_app\" && npx expo install babel-preset-expo 2>&1)",
+      "Bash(cd D:\\\\Personal Assistant\\\\pa_app:*)",
+      "Bash(tail:*)",
+      "Bash(cd \"D:\\\\Personal Assistant\\\\pa_app\" && node -e \"require\\('@babel/parser'\\).parse\\(require\\('fs'\\).readFileSync\\('app/\\(tabs\\)/gym.tsx','utf8'\\),{sourceType:'module',plugins:['typescript','jsx']}\\); console.log\\('OK'\\)\" 2>&1)",
+      "Bash(cd \"D:\\\\Personal Assistant\\\\pa_app\" && npm install react-native-gifted-charts react-native-linear-gradient expo-linear-gradient 2>&1)",
+      "Bash(cd \"D:\\\\Personal Assistant\\\\pa_app\" && npm install react-native-gifted-charts react-native-linear-gradient expo-linear-gradient --legacy-peer-deps 2>&1)",
+      "Bash(cd \"D:\\\\Personal Assistant\\\\pa_app\" && npx expo install react-native-svg 2>&1)",
+      "Bash(find:*)"
+    ]
+  }
+}
